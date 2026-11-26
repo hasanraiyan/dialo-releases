@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0B6E6E"/>
+  <path d="M156 110h200a60 60 0 0 1 60 60v100a60 60 0 0 1-60 60H236l-72 66v-66h-8a60 60 0 0 1-60-60V170a60 60 0 0 1 60-60z" fill="#F4F7F7"/>
+  <g fill="#0B6E6E"><rect x="142" y="195" width="28" height="50" rx="14"/><rect x="192" y="165" width="28" height="110" rx="14"/><rect x="242" y="145" width="28" height="150" rx="14"/><rect x="292" y="175" width="28" height="90" rx="14"/><rect x="342" y="200" width="28" height="40" rx="14"/></g>
+</svg>
